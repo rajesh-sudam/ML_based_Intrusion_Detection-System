@@ -36,14 +36,14 @@ warnings.filterwarnings("ignore")
 pd.set_option("display.max_columns", None)
 
 
-DATA_PATH       = r"MachineLearningCVE"   # ← your folder
-OUTPUT_DIR      = r"ids_output"            # ← where results go
-N_FEATURES      = 20          # top-K features to keep after selection
-TEST_SIZE       = 0.15        # 15 % test
-VAL_SIZE        = 0.15        # 15 % validation  (from remaining 85 %)
+DATA_PATH       = r"MachineLearningCVE"  
+OUTPUT_DIR      = r"ids_output"            
+N_FEATURES      = 20         
+TEST_SIZE       = 0.15       
+VAL_SIZE        = 0.15        
 RANDOM_STATE    = 42
-MAX_SMOTE       = 5000        # cap minority classes before SMOTE (speed)
-MAX_BENIGN      = 200_000     # undersample BENIGN to this count
+MAX_SMOTE       = 5000       
+MAX_BENIGN      = 200_000    
 
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -61,7 +61,7 @@ for f in csv_files:
     try:
         dfs.append(pd.read_csv(f, low_memory=False))
     except Exception as e:
-        print(f"  ✖  Error: {e}")
+        print(f"  ✖Error: {e}")
 
 df = pd.concat(dfs, ignore_index=True)
 print(f"\nRaw shape : {df.shape}")
