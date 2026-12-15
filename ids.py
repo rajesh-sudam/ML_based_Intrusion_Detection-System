@@ -1,5 +1,6 @@
 import os
 import glob
+import joblib
 import warnings
 import numpy as np
 import pandas as pd
@@ -30,7 +31,7 @@ from sklearn.metrics          import (
     ConfusionMatrixDisplay
 )
 
-import joblib
+
 
 warnings.filterwarnings("ignore")
 pd.set_option("display.max_columns", None)
