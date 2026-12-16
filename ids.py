@@ -403,15 +403,15 @@ model_path = os.path.join(OUTPUT_DIR, "ids_model.pkl")
 joblib.dump(artefact, model_path, compress=3)
 print(f"  Model saved  → {model_path}")
 
-# Save feature list
-feat_path = os.path.join(OUTPUT_DIR, "selected_features.txt")
-with open(feat_path, "w") as f:
-    for feat in top_features:
-        f.write(feat + "\n")
-print(f"  Features saved → {feat_path}")
+# # Save feature list
+# feat_path = os.path.join(OUTPUT_DIR, "selected_features.txt")
+# with open(feat_path, "w") as f:
+#     for feat in top_features:
+#         f.write(feat + "\n")
+# print(f"  Features saved → {feat_path}")
 
-print(f"\n{'═'*60}")
-print(f"  Done. All outputs in: {OUTPUT_DIR}")
-print(f"  Best model : {best_name}")
-print(f"  Test acc   : {acc*100:.2f}%   F1: {f1:.4f}")
-print(f"{'═'*60}\n")
+# print(f"\n{'═'*60}")
+# print(f"  Done. All outputs in: {OUTPUT_DIR}")
+# print(f"  Best model : {best_name}")
+# print(f"  Test acc   : {acc*100:.2f}%   F1: {f1:.4f}")
+# print(f"{'═'*60}\n")
